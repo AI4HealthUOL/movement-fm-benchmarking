@@ -1,0 +1,6 @@
+dataset_name: wisdm
+display_name: WISDM
+sampling_frequency: 20.0
+positions:
+  - thigh   # WISDM "phone" device — worn in trouser pocket -> thigh
+  - wrist   # WISDM "watch" device -> wrist

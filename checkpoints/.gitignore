@@ -1,0 +1,8 @@
+# Keep the directory structure but ignore the actual model weights.
+# Each subdirectory should contain only its README and the binary weights file.
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.safetensors
+monoselfpab_lit/

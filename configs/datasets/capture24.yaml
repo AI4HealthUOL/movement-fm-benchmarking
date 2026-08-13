@@ -1,0 +1,5 @@
+dataset_name: capture24
+display_name: Capture-24 (Willetts2018)
+sampling_frequency: 100.0
+positions:
+  - wrist

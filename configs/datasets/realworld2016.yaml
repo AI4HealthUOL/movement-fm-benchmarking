@@ -1,0 +1,11 @@
+dataset_name: realworld2016
+display_name: RealWorld2016
+sampling_frequency: 50.0
+positions:
+  - chest
+  - wrist
+  - head
+  - shin
+  - thigh
+  - upperarm
+  - waist

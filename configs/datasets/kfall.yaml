@@ -1,0 +1,5 @@
+dataset_name: kfall
+display_name: KFall
+sampling_frequency: 100.0
+positions:
+  - waist

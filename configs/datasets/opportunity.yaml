@@ -1,0 +1,9 @@
+dataset_name: opportunity
+display_name: OPPORTUNITY (locomotion)
+sampling_frequency: 30.0
+positions:
+  - back
+  - right_upper_arm
+  - right_lower_arm
+  - left_upper_arm
+  - left_lower_arm

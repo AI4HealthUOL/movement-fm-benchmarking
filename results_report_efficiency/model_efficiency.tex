@@ -1,0 +1,20 @@
+\begin{table*}[!ht]
+    \centering
+    \caption{Comparison of computational cost, memory usage and inference efficiency for supervised baseline models and FMs. GFLOP forward (F) and backward (B), peak GPU memory in MB, throughput (Thr) in samples/s and latency (Lat) in ms/sample. FMs use their pretraining sampling frequency (fs); baselines use native dataset fs.}
+    \begin{tabular}{cccccc}
+        \toprule
+        \textbf{Model} & \textbf{fs [Hz]} & \textbf{Parameters [M]} & \textbf{$\downarrow$ GFLOP (F /B)} & \textbf{$\downarrow$ GPU Memory [MB]} & \textbf{$\uparrow$ Thr / $\downarrow$ Lat} \\
+        \midrule
+        NormWear & 65 & 136.131 & 286.1 / 0.00003688 & 4259.965 & 110.294 / 9.067\\
+        UniMTS & 20 & 5.185 & 8.776 / 0.5799 & 779.680 & 2084.980 / 0.480\\
+        Oxford SSL & 30 & 10.986 & 0.001187 / 0.002114 & 92.084 & 17696.684 / 0.057\\
+        ElderNet & 30 & 11.391 & 0.0006589 / 0.001057 & 93.703 & 17506.913 / 0.057\\
+        \midrule
+        TinyHAR & 100 & 0.117 & 0.1122 / 0.03783 & 134.782 & 1029.459 / 0.971\\
+        Inception1D & 100 & 0.474 & 0.0001577 / 0.0004690 & 181.221 & 15061.698 / 0.066\\
+        S4 & 100 & 2.245 & 2.533 / 5.050 & 944.135 & 1911.813 / 0.523\\
+        XResNet1D & 100 & 0.890 & 0.0002732 / 0.00008859 & 98.580 & 11694.199 / 0.086\\
+        \bottomrule
+    \end{tabular}
+    \label{tab:model_efficiency}
+\end{table*}

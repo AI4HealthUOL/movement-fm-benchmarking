@@ -1,0 +1,6 @@
+dataset_name: har70plus
+display_name: HAR70+
+sampling_frequency: 50.0
+positions:
+  - lower_back
+  - thigh

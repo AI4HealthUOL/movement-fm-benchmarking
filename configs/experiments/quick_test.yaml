@@ -1,0 +1,29 @@
+experiment_name: quick_test
+description: "Quick smoke test with 1 dataset, 1 model, 1 epoch"
+
+datasets:
+  - pamap2
+
+models:
+  - normwear
+
+evaluation_modes:
+  - frozen_linear
+
+hyperparameters:
+  epochs: 1
+  batch_size: 128
+  lr: 3.0e-4
+  optimizer: adam
+  amsgrad: true
+  weight_decay: 0.01
+  normalize: true
+  bootstrap: false
+  precision: "32"
+
+early_stopping:
+  enabled: false
+
+data_base_path: datasets/fm_movement_data/processed_data
+output_base_path: results/quick_test
+mlflow: false

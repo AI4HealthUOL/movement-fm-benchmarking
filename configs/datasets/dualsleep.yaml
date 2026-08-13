@@ -1,0 +1,6 @@
+dataset_name: dualsleep
+display_name: DualSleep
+sampling_frequency: 50.0
+positions:
+  - lower_back
+  - thigh

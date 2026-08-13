@@ -1,0 +1,6 @@
+dataset_name: harth
+display_name: HARTH
+sampling_frequency: 50.0
+positions:
+  - lower_back
+  - thigh

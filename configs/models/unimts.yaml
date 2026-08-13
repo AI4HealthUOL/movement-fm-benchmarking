@@ -1,0 +1,22 @@
+model_name: unimts
+display_name: UniMTS
+type: foundation_model
+
+preferred_positions:
+  - wrist
+  - thigh
+  - lower_back
+  - chest
+
+sampling_frequency: 20.0
+
+# Input window length fed to the model, in seconds.
+input_size: 6
+
+checkpoint_path: checkpoints/unimts/UniMTS.pth
+
+lr:
+
+weight_decay:
+
+batch_size:

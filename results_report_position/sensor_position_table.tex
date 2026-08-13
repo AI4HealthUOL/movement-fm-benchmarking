@@ -1,0 +1,19 @@
+\begin{table}[t]
+    \centering
+    \caption{Macro AUROC by sensor position on RealWorld2016 (full finetune).}
+    \label{tab:sensor_position}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{lcccccccc}
+        \toprule
+        \textbf{Position} & \textbf{NormWear} & \textbf{UniMTS} & \textbf{Oxford SSL} & \textbf{ElderNet} & \textbf{TinyHAR} & \textbf{Inception1D} & \textbf{S4} & \textbf{XResNet1D}\\
+        \midrule
+        Chest & 0.940 & \textbf{0.985} & \textbf{0.979} & \textbf{0.984} & 0.965 & 0.974 & \textbf{\underline{0.987}} & 0.967 \\
+        Wrist & 0.892 & 0.861 & \textbf{0.959} & \textbf{\underline{0.963}} & 0.886 & 0.889 & 0.848 & 0.898 \\
+        Head & 0.892 & \textbf{0.949} & 0.926 & \textbf{\underline{0.962}} & 0.900 & 0.905 & 0.926 & 0.919 \\
+        Shin & 0.948 & 0.931 & \textbf{0.982} & \textbf{\underline{0.983}} & 0.957 & 0.945 & 0.970 & 0.949 \\
+        Thigh & 0.928 & 0.901 & 0.949 & \textbf{\underline{0.970}} & 0.926 & 0.915 & 0.925 & 0.933 \\
+        Upperarm & \textbf{\underline{0.965}} & \textbf{0.950} & 0.942 & 0.946 & 0.944 & 0.906 & \textbf{0.947} & \textbf{0.957} \\
+        Waist & \textbf{0.976} & \textbf{0.978} & \textbf{0.970} & \textbf{0.974} & 0.964 & 0.949 & \textbf{\underline{0.979}} & \textbf{0.973} \\
+        \bottomrule
+    \end{tabular}}
+\end{table}

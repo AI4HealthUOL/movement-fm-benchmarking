@@ -1,0 +1,14 @@
+model_name: tinyhar
+display_name: TinyHAR
+type: baseline
+
+preferred_positions:
+  - wrist
+  - thigh
+  - lower_back
+  - chest
+
+sampling_frequency: null
+
+# Input window length fed to the model, in seconds.
+input_size: 6

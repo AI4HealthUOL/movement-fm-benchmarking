@@ -1,0 +1,34 @@
+\textbf{HAR}\\
+PAMAP2 & 0.874 & \textbf{0.905} & \textbf{0.895} & \textbf{0.894} & \textbf{0.917} & \textbf{0.913} & 0.874 & \textbf{\underline{0.918}} \\
+HAR70+ & \textbf{\underline{0.943}} & \textbf{0.925} & 0.841 & 0.855 & 0.907 & 0.888 & \textbf{0.932} & 0.849 \\
+HARTH & \textbf{0.980} & 0.979 & 0.968 & 0.971 & 0.963 & \textbf{0.983} & \textbf{\underline{0.987}} & \textbf{0.987} \\
+USC-HAD & 0.953 & \textbf{\underline{0.972}} & 0.954 & 0.953 & 0.958 & \textbf{0.966} & \textbf{0.970} & \textbf{0.964} \\
+WISDM & 0.917 & \textbf{0.945} & \textbf{0.950} & \textbf{\underline{0.950}} & \textbf{0.945} & \textbf{0.941} & \textbf{0.947} & 0.926 \\
+RealWorld & \textbf{0.935} & 0.834 & \textbf{0.949} & \textbf{\underline{0.950}} & 0.894 & 0.887 & 0.852 & 0.896 \\
+\midrule
+\textbf{Sleep}\\
+Dualsleep & 0.569 & \textbf{\underline{0.621}} & \textbf{0.600} & \textbf{0.569} & \textbf{0.590} & \textbf{0.621} & \textbf{0.620} & \textbf{0.591} \\
+\midrule
+\textbf{Fall}\\
+KFall & 0.957 & \textbf{\underline{0.993}} & 0.971 & 0.971 & 0.948 & 0.983 & 0.988 & 0.986 \\
+SisFall & 0.890 & 0.912 & \textbf{0.980} & \textbf{\underline{0.981}} & 0.900 & 0.910 & 0.921 & 0.908 \\
+\midrule
+\textbf{Stress}\\
+WESAD & 0.577 & 0.479 & \textbf{0.665} & \textbf{\underline{0.665}} & 0.457 & 0.525 & 0.567 & 0.509 \\
+\midrule
+\textbf{Demographics}\\
+\midrule
+\textbf{Age [years]}\\
+PAMAP2 & 7.224 & 8.734 & 9.931 & 9.536 & 7.006 & \textbf{\underline{6.409}} & 6.756 & 9.173 \\
+SisFall & \textbf{13.873} & \textbf{9.873} & 15.720 & 15.625 & 15.763 & \textbf{10.289} & \textbf{\underline{8.770}} & \textbf{9.805} \\
+USC-HAD & 13.187 & 14.073 & 15.259 & 15.611 & \textbf{\underline{12.927}} & 14.763 & 14.380 & 17.451 \\
+WESAD & 1.322 & \textbf{\underline{0.248}} & 1.006 & 0.724 & 1.519 & 0.667 & 1.028 & \textbf{0.394} \\
+\midrule
+\textbf{Weight [kg]}\\
+PAMAP2 & 11.168 & 13.162 & 35.212 & 34.665 & 47.470 & 13.541 & \textbf{\underline{9.667}} & 11.243 \\
+USC-HAD & 28.135 & 28.151 & 23.960 & \textbf{\underline{22.554}} & 28.424 & 30.754 & 29.612 & 27.196 \\
+WESAD & 19.090 & 17.795 & 15.083 & \textbf{\underline{13.762}} & 18.505 & 15.062 & 18.326 & 15.596 \\
+\midrule
+\textbf{Height [cm]}\\
+USC-HAD & 13.143 & \textbf{\underline{12.912}} & 97.160 & 98.607 & 118.542 & 16.325 & 14.215 & 13.808 \\
+WESAD & \textbf{\underline{3.902}} & 4.098 & 51.977 & 51.381 & 56.343 & \textbf{3.909} & 10.387 & \textbf{3.932} \\

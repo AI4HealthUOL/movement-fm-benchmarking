@@ -1,0 +1,15 @@
+model_name: xresnet1d50
+display_name: XResNet1D50
+type: baseline
+
+preferred_positions:
+  - wrist
+  - thigh
+  - lower_back
+  - chest
+
+# Baselines use native dataset sampling frequency (null = use fs_data)
+sampling_frequency: null
+
+# Input window length fed to the model, in seconds.
+input_size: 6

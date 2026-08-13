@@ -1,0 +1,5 @@
+dataset_name: wesad
+display_name: WESAD
+sampling_frequency: 32.0
+positions:
+  - wrist

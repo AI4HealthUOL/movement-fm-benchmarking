@@ -1,0 +1,22 @@
+job_name: gpu_standard
+description: "Standard single-GPU SLURM array task on HPC (one task = one cell-fold)"
+
+slurm:
+  partition: mpcg_smds.p   # partition used for the FM-benchmark runs
+  gpus: 4                  # one GPU per array task
+  cpus_per_task: 32
+  memory: "512G"           # capture24 memmap is large; 256G is safe
+  time: "96:00:00"         # per array TASK (one model training to early-stop/100 ep)
+  nodes: 1
+
+  # Log naming for the generated array script:
+  #   job_name -> #SBATCH --job-name=<job_name>_<experiment>
+  #   log_dir  -> #SBATCH --output/--error=<log_dir>/%x_%A_%a.{out,err}
+  #               (%x=job name, %A=array job id, %a=array task id)
+  # Defaults: job_name=fm-bench, log_dir=slurm/<experiment>/logs.
+  job_name: fm-bench
+  log_dir: logs/slurm
+
+environment:
+  conda_env: lightning3
+  modules: []

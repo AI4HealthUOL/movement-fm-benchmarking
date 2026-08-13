@@ -1,0 +1,56 @@
+experiment_name: sensor_position
+description: "Sensor position analysis – realworld2016 across 7 body positions, full_finetune only"
+
+datasets:
+  - realworld2016_chest
+  - realworld2016_head
+  - realworld2016_shin
+  - realworld2016_thigh
+  - realworld2016_upperarm
+  - realworld2016_waist
+  - realworld2016_wrist # originally forearm, but renamed to wrist in our prepped dataset
+
+models:
+  - normwear
+  - unimts
+  - oxfordssl
+  - eldernet
+  - xresnet1d50
+  - inception1d
+  - s4
+  - tinyhar
+
+evaluation_modes:
+  - full_finetune
+
+baseline_models:
+  - xresnet1d50
+  - inception1d
+  - s4
+  - tinyhar
+
+# Shared hyperparameters (same conditions for all models)
+hyperparameters:
+  epochs: 100
+  batch_size: 128
+  lr: 3.0e-4
+  optimizer: adam
+  amsgrad: true
+  weight_decay: 0.01
+  normalize: false
+  bootstrap: true
+  precision: "32"
+
+early_stopping:
+  enabled: true
+  patience: 30
+  classification:
+    monitor: macro_auc_agg_val0
+    mode: max
+
+export_predictions: true
+
+data_base_path: datasets/fm_movement_data/processed_data
+output_base_path: results/sensor_position
+prediction_base_path: results/sensor_position/predictions
+mlflow: false

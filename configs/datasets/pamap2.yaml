@@ -1,0 +1,7 @@
+dataset_name: pamap2
+display_name: PAMAP2
+sampling_frequency: 100.0
+positions:
+  - wrist
+  - chest
+  - ankle

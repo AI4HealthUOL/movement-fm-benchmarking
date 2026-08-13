@@ -1,0 +1,5 @@
+dataset_name: uschad
+display_name: USCHAD
+sampling_frequency: 100.0
+positions:
+  - front_right_hip

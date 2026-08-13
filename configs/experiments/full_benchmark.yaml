@@ -1,0 +1,67 @@
+experiment_name: full_benchmark
+description: "Full FM benchmarking – 100 epochs, all datasets, 3 acc channels per position"
+
+datasets:
+  - pamap2
+  - harth
+  - har70plus
+  - dualsleep
+  - kfall
+  - uschad
+  - wesad
+  - stressednurses
+  - sisfall
+  - wisdm
+  - realworld2016
+
+models:
+  - normwear
+  - unimts
+  - oxfordssl
+  - eldernet
+  - xresnet1d50
+  - inception1d
+  - s4
+  - tinyhar
+
+evaluation_modes:
+  - frozen_linear   # frozen backbone + single nn.Linear head
+  - frozen_query    # frozen backbone + non-linear query-attention head
+  - full_finetune   # everything trainable
+
+# Baselines models (only full_finetune)
+baseline_models:
+  - xresnet1d50
+  - inception1d
+  - s4
+  - tinyhar
+
+# Shared hyperparameters
+hyperparameters:
+  epochs: 100
+  batch_size: 128
+  lr: 3.0e-4
+  optimizer: adam
+  amsgrad: true
+  weight_decay: 0.01
+  normalize: false
+  bootstrap: true
+  precision: "32"
+  discriminative_lr_factor: None # 0.1  # FM full_finetune: input LR/100, backbone LR/10, head LR
+
+early_stopping:
+  enabled: true
+  patience: 30
+  classification:
+    monitor: macro_auc_agg_val0
+    mode: max
+  regression:
+    monitor: mae_agg_val0
+    mode: min
+
+export_predictions: true
+
+data_base_path: datasets/fm_movement_data/processed_data
+output_base_path: results/full_benchmark
+prediction_base_path: results/full_benchmark/predictions
+mlflow: false

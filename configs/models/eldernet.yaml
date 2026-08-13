@@ -1,0 +1,24 @@
+model_name: eldernet
+display_name: ElderNet
+type: foundation_model
+
+preferred_positions:
+  - wrist
+  - thigh
+  - lower_back
+  - chest
+
+sampling_frequency: 30.0
+
+# Input window length fed to the model, in seconds.
+# ElderNet's SSL pretraining used 10 s windows.
+input_size: 10
+
+checkpoint_path: null  # loaded via torch.hub
+
+
+lr:
+
+weight_decay:
+
+batch_size:

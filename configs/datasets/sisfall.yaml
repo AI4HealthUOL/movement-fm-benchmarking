@@ -1,0 +1,5 @@
+dataset_name: sisfall
+display_name: SisFall
+sampling_frequency: 200.0
+positions:
+  - waist
