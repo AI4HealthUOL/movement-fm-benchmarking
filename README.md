@@ -1,4 +1,5 @@
 # Foundation models for movement data: Are they ready for prime-time?
+Official repository for [**Foundation models for movement data: Are they ready for prime-time?**](https://arxiv.org/abs/2608.13316) (arXiv 2026)
 
 ## Abstract
 
@@ -126,3 +127,18 @@ python concept_analysis/generate_realworld_figures.py --pretrained --sections ck
 ```
 
 Use `--gpu 0 1 2 3` on the layer-wise step to parallelise across GPUs. Drop `--pretrained` on the figure step (and add `--finetuned` on the layer-wise step) to run the analysis on the finetuned checkpoints instead of the pretrained FMs.
+
+## Cite as
+
+```bibtex
+@article{braeuer2026foundationmodelsmovementdata,
+      title={Foundation models for movement data: Are they ready for prime-time?}, 
+      author={Alexander Br\"{a}uer and Benjamin Cauchi and Nils Strodthoff},
+      journal={arXiv preprint 2608.13316},
+      year={2026},
+      eprint={2608.13316},
+      archivePrefix={arXiv},
+      primaryClass={eess.SP},
+      url={https://arxiv.org/abs/2608.13316}, 
+}
+```
